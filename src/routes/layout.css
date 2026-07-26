@@ -5,3 +5,16 @@
 @import '@skeletonlabs/skeleton'; 
 @import '@skeletonlabs/skeleton-svelte'; 
 @import '@skeletonlabs/skeleton/themes/cerberus';
+
+@import '@fontsource/vollkorn';
+@import '@fontsource/cinzel-decorative';
+
+[data-theme='cerberus'] {
+    --typo-base--font-family: 'Vollkorn', serif;
+    --typo-heading--font-family: 'Cinzel Decorative', serif;
+}
+
+.h1 { padding-block: 0.25em .08em; }
+.h2 { padding-block: .2em .06em; }
+.h3 { padding-block: .15em .05em; } 
+.h4, .h5, .h6 { padding-block: .13em 0; } 
