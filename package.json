@@ -41,6 +41,6 @@
 	"dependencies": {
 		"@fontsource/cinzel-decorative": "^5.3.0",
 		"@fontsource/vollkorn": "^5.3.0",
-		"@lucide/svelte": "^1.27.0"
+		"@lucide/svelte": "^1.84.0"
 	}
 }
